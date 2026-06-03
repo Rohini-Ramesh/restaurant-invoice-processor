@@ -1,0 +1,16 @@
+SYSCO FOODS
+Invoice #: SYS-2024-08841
+Invoice Date: June 1, 2026
+Due Date: June 15, 2026
+Bill To: The Smoked Taco - Madison, WI
+
+Items:
+1. Chicken Breast (10 lbs x 5 cases) - $18.50/case - Total: $92.50
+2. Roma Tomatoes (25 lbs) - $1.20/lb - Total: $30.00
+3. Corn Tortillas (200 count x 3 packs) - $12.00/pack - Total: $36.00
+4. Commercial Fryer Repair Parts - Total: $1,250.00
+5. Paper To-Go Bags (500 count) - $0.08/bag - Total: $40.00
+6. Hand Sanitizer (12 bottles) - $4.50/bottle - Total: $54.00
+7. Avocados (case of 48) - $45.00/case - Total: $45.00
+
+Invoice Total: $1,547.50

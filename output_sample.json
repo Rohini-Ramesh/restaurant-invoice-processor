@@ -1,0 +1,69 @@
+{
+  "vendor_name": "SYSCO FOODS",
+  "invoice_number": "SYS-2024-08841",
+  "invoice_date": "2026-06-01",
+  "due_date": "2026-06-15",
+  "line_items": [
+    {
+      "description": "Chicken Breast (10 lbs x 5 cases)",
+      "quantity": 5,
+      "unit_price": 18.50,
+      "total": 92.50,
+      "gl_category": "Food Cost",
+      "confidence": 0.99
+    },
+    {
+      "description": "Roma Tomatoes (25 lbs)",
+      "quantity": 25,
+      "unit_price": 1.20,
+      "total": 30.00,
+      "gl_category": "Food Cost",
+      "confidence": 0.99
+    },
+    {
+      "description": "Corn Tortillas (200 count x 3 packs)",
+      "quantity": 3,
+      "unit_price": 12.00,
+      "total": 36.00,
+      "gl_category": "Food Cost",
+      "confidence": 0.97
+    },
+    {
+      "description": "Commercial Fryer Repair Parts",
+      "quantity": 1,
+      "unit_price": 1250.00,
+      "total": 1250.00,
+      "gl_category": "Repairs & Maintenance",
+      "confidence": 0.91
+    },
+    {
+      "description": "Paper To-Go Bags (500 count)",
+      "quantity": 500,
+      "unit_price": 0.08,
+      "total": 40.00,
+      "gl_category": "Paper & Supplies",
+      "confidence": 0.95
+    },
+    {
+      "description": "Hand Sanitizer (12 bottles)",
+      "quantity": 12,
+      "unit_price": 4.50,
+      "total": 54.00,
+      "gl_category": "Cleaning Supplies",
+      "confidence": 0.88
+    },
+    {
+      "description": "Avocados (case of 48)",
+      "quantity": 1,
+      "unit_price": 45.00,
+      "total": 45.00,
+      "gl_category": "Food Cost",
+      "confidence": 0.98
+    }
+  ],
+  "invoice_total": 1547.50,
+  "anomalies": [
+    "High-value line item detected: Commercial Fryer Repair Parts - $1,250.00 (exceeds $1,000 threshold — recommend human review before posting to R365)"
+  ],
+  "r365_ready": true
+}
